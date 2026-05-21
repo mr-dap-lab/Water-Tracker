@@ -1,0 +1,6 @@
+{
+  "name": "Water Tracker",
+  "description": "An elegant, minimalist water tracker to reach your daily hydration goals with custom notification reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

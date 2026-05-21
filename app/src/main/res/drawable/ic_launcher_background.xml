@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Solid base color: Abyss deep night blue -->
+    <path
+        android:fillColor="#0B1220"
+        android:pathData="M0,0 H108 V108 H0 Z"/>
+    
+    <!-- Sophisticated background pattern: soft water waves/bubbles in back -->
+    <path
+        android:fillColor="#0F1F35"
+        android:pathData="M15,20 C25,20 20,40 35,40 C50,40 45,20 60,20 C75,20 70,40 85,40 C100,40 95,20 110,20 V110 H15 Z" />
+    <path
+        android:fillColor="#152F4E"
+        android:pathData="M-10,55 C10,55 5,75 25,75 C45,75 40,55 60,55 C80,55 75,75 95,75 C115,75 110,55 130,55 V120 H-10 Z" />
+
+    <!-- Tiny decorative bubble sparks -->
+    <path
+        android:fillColor="#1D3E64"
+        android:pathData="M25,12 A2,2 0,1 1,21 12 A2,2 0,1 1,25 12 Z M80,25 A3,3 0,1 1,74 25 A3,3 0,1 1,80 25 Z" />
+</vector>
