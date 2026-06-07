@@ -1,21 +1,79 @@
-<div align="center">
-<!--img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" /-->
-</div>
+# 💧 Water Tracker
 
-# Run and deploy your AI Studio app
+> A simple Android app for tracking daily water consumption — built with Kotlin and a Gemini-powered assist layer.
 
-This contains everything you need to run your app locally.
+Log what you drink, see your daily intake at a glance, and build a healthier hydration habit. A focused little utility app that does one thing well.
 
-View your app in AI Studio: https://ai.studio/apps/90b04992-b70e-481e-afbc-6128453e29db
+---
 
-## Run Locally
+## ✨ Features
 
-**Prerequisites:**  [Android Studio](https://developer.android.com/studio)
+- 💧 **Log water intake** — quickly record each glass or bottle throughout the day
+- 📊 **Daily totals** — see how much you've had against your goal
+- 🤖 **Gemini-powered assist** — AI layer for smarter tracking and suggestions
+- 📱 **Native Android** — built entirely in Kotlin
 
+---
 
-1. Open Android Studio
-2. Select **Open** and choose the directory containing this project
-3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Create a file named `.env` in the project directory and set `GEMINI_API_KEY` in that file to your Gemini API key (see `.env.example` for an example)
-5. Remove this line from the app's `build.gradle.kts` file: `signingConfig = signingConfigs.getByName("debugConfig")`
-6. Run the app on an emulator or physical device
+## 🛠️ Tech stack
+
+| Layer | Technology |
+|-------|-----------|
+| Language | Kotlin (100%) |
+| Build | Gradle (Kotlin DSL) |
+| AI | Google Gemini API |
+| Scaffold | Google AI Studio repository template |
+
+---
+
+## 🚀 Run locally
+
+**Prerequisites:** [Android Studio](https://developer.android.com/studio)
+
+1. Open **Android Studio**.
+2. Select **Open** and choose the directory containing this project.
+3. Let Android Studio resolve any incompatibilities as it imports the project.
+4. Create a file named `.env` in the project root and set your Gemini API key (see [`.env.example`](./.env.example)):
+   ```
+   GEMINI_API_KEY=your_key_here
+   ```
+5. In the app's `build.gradle.kts`, remove this line:
+   ```kotlin
+   signingConfig = signingConfigs.getByName("debugConfig")
+   ```
+6. Run the app on an emulator or a physical device.
+
+> 🔑 Get a Gemini API key from [Google AI Studio](https://ai.studio/).
+
+---
+
+## 📂 Project structure
+
+```
+Water-Tracker/
+├── app/                  # Android app source (Kotlin)
+├── gradle/               # Gradle wrapper & config
+├── .env.example          # Template for your Gemini API key
+├── build.gradle.kts      # App-level build config
+├── settings.gradle.kts   # Project settings
+└── metadata.json         # App metadata
+```
+
+---
+
+## 🗺️ Roadmap ideas
+
+- [ ] Customizable daily hydration goals
+- [ ] Reminders / notifications to drink water
+- [ ] Weekly and monthly intake history
+- [ ] Unit toggle (ml / fl oz)
+
+---
+
+## 🤝 Contributing
+
+Issues and pull requests are welcome. Keep changes focused and the build green.
+
+---
+
+*Built by [Diego Avella](https://github.com/mr-dap-lab) · scaffolded from the [Google AI Studio template](https://github.com/google-gemini/aistudio-repository-template).*
